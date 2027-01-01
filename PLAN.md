@@ -1,6 +1,13 @@
 # Plan
 The things to do before ixion can be implemented in hardware.
 
+* Keep it 8-bit
+* Modernise and bring everyting up to C99
+* Implement SYSLOG
+* VHDL description of the CPU
+* Investigate supervisor mode flag and BIG80-like MMU
+* Investigate hardware implementation
+
 ## SYSCALL
 The decision has been made: `HALT` (0x08) is replaced by a `SYSCALL0` (0x08) to SYSCALL7 (0x0F).
 The vector table has not been established yet, but could be either fixed or defined later.
