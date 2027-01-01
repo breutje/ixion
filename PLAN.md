@@ -4,6 +4,7 @@ The things to do before ixion can be implemented in hardware.
 * Keep it 8-bit
 * Modernise and bring everyting up to C99
 * Implement SYSLOG
+* Update documentation
 * VHDL description of the CPU
 * Investigate supervisor mode flag and BIG80-like MMU
 * Investigate hardware implementation
